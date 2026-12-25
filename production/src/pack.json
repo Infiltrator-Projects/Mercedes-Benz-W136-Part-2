@@ -1,0 +1,1227 @@
+{
+  "id": "900001136",
+  "repo": "Mercedes-Benz-W136-Part-2",
+  "pack": "W136-Part-2",
+  "series": 136,
+  "brand": "MB",
+  "mark": "W136",
+  "title": "Mercedes-Benz W136 · Part 2",
+  "note": "Mercedes-Benz W136 · Part 2 covers 26 configurations with in-game availability spanning 1946–1955. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W136 · Part 2 covers 26 configurations with in-game availability spanning 1946–1955. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "3",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 4,
+  "vehicles": {
+    "w136_170v_flatbed": {
+      "name": "Mercedes-Benz 170 V (W136) - Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 95",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.250",
+        "$RESOURCE_CAPACITY 0.75",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1946 1949",
+        "$COUNTRY 39003"
+      ],
+      "count": 6,
+      "speed": 95,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        14.22,
+        36.755,
+        64.056,
+        95
+      ],
+      "source": {
+        "main": "0b1089acd745d8481647f236",
+        "lod1": "964a695a73b8e1596d10484b"
+      }
+    },
+    "w136_170v_delivery_van_1946": {
+      "name": "Mercedes-Benz 170 V (W136) - Delivery Van [1946-1949]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Delivery Van [1946-1949]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 95",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 0.75",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1946 1949",
+        "$COUNTRY 39003"
+      ],
+      "count": 6,
+      "speed": 95,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        14.22,
+        36.755,
+        64.056,
+        95
+      ],
+      "source": {
+        "main": "62ef74796f6c582e7c3952e8",
+        "lod1": "0faff322c27c955d725b54d5"
+      }
+    },
+    "w136_170v_1947": {
+      "name": "Mercedes-Benz 170 V (W136) [1947-1950]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) [1947-1950]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.160",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1947 1950",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170v_ambulance": {
+      "name": "Mercedes-Benz 170 V (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$SIREN_POINT 0.00000 2.03100 -0.01700",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 95",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.350",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1946 1950",
+        "$COUNTRY 39003",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170v_1947"
+      ],
+      "count": 1,
+      "speed": 95,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        14.22,
+        36.755,
+        64.056,
+        95
+      ],
+      "source": {
+        "main": "8054f777aa7cab7a086f01a6",
+        "lod1": "15f7e3fafbcb232390ed7c8b"
+      }
+    },
+    "w136_170v_radio_patrol": {
+      "name": "Mercedes-Benz 170 V (W136) - Radio Patrol",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$SIREN_POINT 0.00000 1.68100 -0.15700",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Radio Patrol\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.19",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1949 1950",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001136/w136_170v_1947"
+      ],
+      "count": 1,
+      "speed": 108,
+      "siren": true,
+      "paint": [
+        7
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "2dc4da55d7c341e1905edaef",
+        "lod1": "92b21b2a1aa065cc2423502f"
+      }
+    },
+    "w136_170d": {
+      "name": "Mercedes-Benz 170 D (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 D (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1949 1950",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 100,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        20.0,
+        42.0,
+        70.0,
+        100.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170dotp_police": {
+      "name": "Mercedes-Benz 170 D OTP (W136) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$SIREN_POINT 0.00000 1.31600 -0.15700",
+        "$NAME_STR \"Mercedes-Benz 170 D OTP (W136) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1951 1952",
+        "$COUNTRY 39005",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001136/w136_170da"
+      ],
+      "count": 1,
+      "speed": 100,
+      "siren": true,
+      "paint": [
+        7
+      ],
+      "gears": [
+        14.968,
+        38.689,
+        67.427,
+        100
+      ],
+      "source": {
+        "main": "f812b56cc66a7ef0271e6504",
+        "lod1": "a3541efef0e7cfc9e50e4a90"
+      }
+    },
+    "w136_170va": {
+      "name": "Mercedes-Benz 170 Va (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 Va (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 116",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.185",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1950 1952",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 116,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        23.2,
+        48.72,
+        81.2,
+        116.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170va_delivery_van": {
+      "name": "Mercedes-Benz 170 Va (W136) - Delivery Van",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$NAME_STR \"Mercedes-Benz 170 Va (W136) - Delivery Van\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.320",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1952 1952",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 100,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        14.968,
+        38.689,
+        67.427,
+        100
+      ],
+      "source": {
+        "main": "62ef74796f6c582e7c3952e8",
+        "lod1": "0faff322c27c955d725b54d5"
+      }
+    },
+    "w136_170va_ambulance": {
+      "name": "Mercedes-Benz 170 Va (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$SIREN_POINT 0.00000 2.03100 -0.01700",
+        "$NAME_STR \"Mercedes-Benz 170 Va (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 105",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.36",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1950 1952",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170va"
+      ],
+      "count": 1,
+      "speed": 105,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        21.0,
+        44.1,
+        73.5,
+        105.0
+      ],
+      "source": {
+        "main": "8054f777aa7cab7a086f01a6",
+        "lod1": "15f7e3fafbcb232390ed7c8b"
+      }
+    },
+    "w136_170da": {
+      "name": "Mercedes-Benz 170 Da (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 Da (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 105",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.245",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1950 1952",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 105,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.0,
+        44.1,
+        73.5,
+        105.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170da_estate": {
+      "name": "Mercedes-Benz 170 Da (W136) - Estate",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 Da (W136) - Estate\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1951 1951",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 100,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        14.968,
+        38.689,
+        67.427,
+        100
+      ],
+      "source": {
+        "main": "e327eb559f2f8232db8fd08b",
+        "lod1": "22d19e12cb397c55576f8ade"
+      }
+    },
+    "w136_170da_pickup": {
+      "name": "Mercedes-Benz 170 Da (W136) - Pickup",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 Da (W136) - Pickup\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 95",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1951 1951",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 95,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        14.22,
+        36.755,
+        64.056,
+        95
+      ],
+      "source": {
+        "main": "4ad808ccc2ab1f1c4cd8be21",
+        "lod1": "5176c9da0b3a188ecc7e4330"
+      }
+    },
+    "w136_170da_ambulance": {
+      "name": "Mercedes-Benz 170 Da (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$SIREN_POINT 0.00000 2.03100 -0.01700",
+        "$NAME_STR \"Mercedes-Benz 170 Da (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.350",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1950 1952",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170da"
+      ],
+      "count": 1,
+      "speed": 100,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        14.968,
+        38.689,
+        67.427,
+        100
+      ],
+      "source": {
+        "main": "8054f777aa7cab7a086f01a6",
+        "lod1": "15f7e3fafbcb232390ed7c8b"
+      }
+    },
+    "w136_170vb": {
+      "name": "Mercedes-Benz 170 Vb (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 Vb (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 116",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.185",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 116,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        23.2,
+        48.72,
+        81.2,
+        116.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170vb_ambulance": {
+      "name": "Mercedes-Benz 170 Vb (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$SIREN_POINT 0.00000 2.03100 -0.01700",
+        "$NAME_STR \"Mercedes-Benz 170 Vb (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 105",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.36",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170vb"
+      ],
+      "count": 1,
+      "speed": 105,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        21.0,
+        44.1,
+        73.5,
+        105.0
+      ],
+      "source": {
+        "main": "8054f777aa7cab7a086f01a6",
+        "lod1": "15f7e3fafbcb232390ed7c8b"
+      }
+    },
+    "w136_170db": {
+      "name": "Mercedes-Benz 170 Db (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 Db (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 105",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.245",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 105,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.0,
+        44.1,
+        73.5,
+        105.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170db_ambulance": {
+      "name": "Mercedes-Benz 170 Db (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$SIREN_POINT 0.00000 2.03100 -0.01700",
+        "$NAME_STR \"Mercedes-Benz 170 Db (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.39",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170db"
+      ],
+      "count": 1,
+      "speed": 100,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        20.0,
+        42.0,
+        70.0,
+        100.0
+      ],
+      "source": {
+        "main": "8054f777aa7cab7a086f01a6",
+        "lod1": "15f7e3fafbcb232390ed7c8b"
+      }
+    },
+    "w136_170s": {
+      "name": "Mercedes-Benz 170 S (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 S (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1949 1952",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        24.0,
+        50.4,
+        84.0,
+        120.0
+      ],
+      "source": {
+        "main": "2796d63e330999f1c5c50a97",
+        "lod1": "51475ecf2920388e30aa68ef"
+      }
+    },
+    "w136_170s_cabriolet_a": {
+      "name": "Mercedes-Benz 170 S (W136) - Cabriolet A",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 S (W136) - Cabriolet A\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.250",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1949 1951",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "gears": [
+        24.0,
+        50.4,
+        84.0,
+        120.0
+      ],
+      "source": {
+        "main": "56942cb47a6c7f448100b049",
+        "lod1": "fe86fef2fcb008c7905b3f5d"
+      }
+    },
+    "w136_170s_cabriolet_b": {
+      "name": "Mercedes-Benz 170 S (W136) - Cabriolet B",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 S (W136) - Cabriolet B\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1949 1951",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "gears": [
+        24.0,
+        50.4,
+        84.0,
+        120.0
+      ],
+      "source": {
+        "main": "75b023ddbaf711b7c669c7fb",
+        "lod1": "82c9a4e0ccaa6f630e093cf1"
+      }
+    },
+    "w136_170s_police": {
+      "name": "Mercedes-Benz 170 S (W136) - Police Patrol",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$SIREN_POINT 0.00000 1.73100 -0.03950",
+        "$NAME_STR \"Mercedes-Benz 170 S (W136) - Police Patrol\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.270",
+        "$RESOURCE_CAPACITY 6",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1950 1952",
+        "$COUNTRY 39005",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900001136/w136_170s"
+      ],
+      "count": 1,
+      "speed": 120,
+      "siren": true,
+      "paint": [
+        7
+      ],
+      "gears": [
+        17.962,
+        46.427,
+        80.912,
+        120
+      ],
+      "source": {
+        "main": "a97e3431c81dde8dacce7e49",
+        "lod1": "03de0871dc1b370f69a13c7a"
+      }
+    },
+    "w136_170s_v": {
+      "name": "Mercedes-Benz 170 S-V (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 S-V (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 116",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.230",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1953 1955",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 116,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        23.2,
+        48.72,
+        81.2,
+        116.0
+      ],
+      "source": {
+        "main": "2796d63e330999f1c5c50a97",
+        "lod1": "51475ecf2920388e30aa68ef"
+      }
+    },
+    "w136_170s_v_ambulance": {
+      "name": "Mercedes-Benz 170 S-V (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.16150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.16150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.28250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.28250",
+        "$SIREN_POINT 0.00000 2.08100 0.10050",
+        "$NAME_STR \"Mercedes-Benz 170 S-V (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 105",
+        "$MOVEMENT_POWER_KW 33",
+        "$MOVEMENT_EMPTY_WEIGHT 1.400",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1953 1955",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170s_v"
+      ],
+      "count": 1,
+      "speed": 105,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        15.717,
+        40.624,
+        70.798,
+        105
+      ],
+      "source": {
+        "main": "fbe253398659507a29793366",
+        "lod1": "88b16d3de2519a7f21ded7f2"
+      }
+    },
+    "w136_170s_d": {
+      "name": "Mercedes-Benz 170 S-D (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 S-D (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.280",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1953 1955",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 100,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        20.0,
+        42.0,
+        70.0,
+        100.0
+      ],
+      "source": {
+        "main": "2796d63e330999f1c5c50a97",
+        "lod1": "51475ecf2920388e30aa68ef"
+      }
+    },
+    "w136_170s_d_ambulance": {
+      "name": "Mercedes-Benz 170 S-D (W136) - Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.16150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.16150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.28250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.28250",
+        "$SIREN_POINT 0.00000 2.08100 0.10050",
+        "$NAME_STR \"Mercedes-Benz 170 S-D (W136) - Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 95",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1953 1955",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900001136/w136_170s_d"
+      ],
+      "count": 1,
+      "speed": 95,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        14.22,
+        36.755,
+        64.056,
+        95
+      ],
+      "source": {
+        "main": "fbe253398659507a29793366",
+        "lod1": "88b16d3de2519a7f21ded7f2"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "f1e3be",
+      "service": 2,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "e7e8df",
+      "service": 1,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "9": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "10": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "11": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "12": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "13": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
