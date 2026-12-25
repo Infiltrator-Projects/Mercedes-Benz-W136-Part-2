@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W136 · Part 2](previewimage.png)
 
+## History
+
+The first vehicle to leave the damaged Sindelfingen works in May 1946 was a small platform truck. Mercedes-Benz had been able to recover enough of the tooling for the pre-war 170 V to resume production. Delivery vans and ambulances followed as the factory concentrated on the immediate transport needs of post-war Germany.
+
+The four-door saloon returned in 1947. At the Hanover Technical Export Fair in 1949, Mercedes-Benz introduced the **170 D**, fitting the familiar body with a four-cylinder diesel. The same year brought the more spacious 170 S, giving private buyers a larger and better appointed alternative.
+
+Successive Va and Vb revisions continued alongside the corresponding Da and Db diesels. In 1953 the 170 S-V and S-D combined the roomier S body with running gear derived from the smaller cars. These last members of the family remained available until 1955, overlapping the arrival of the new Ponton saloons.
+
 ## Installation
 
 1. [Download 900001136.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W136-Part-2/raw/refs/heads/main/production/900001136.zip).
