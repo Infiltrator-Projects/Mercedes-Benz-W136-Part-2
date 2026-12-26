@@ -1,0 +1,64 @@
+{
+  "kind": "car",
+  "map": {
+    "w136_170v_flatbed": "x136",
+    "w136_170v_delivery_van_1946": "x136",
+    "w136_170v_1947": "x136",
+    "w136_170v_ambulance": "x136",
+    "w136_170v_radio_patrol": "x136",
+    "w136_170d": "x136",
+    "w136_170dotp_police": "x136",
+    "w136_170va": "x136",
+    "w136_170va_delivery_van": "x136",
+    "w136_170va_ambulance": "x136",
+    "w136_170da": "x136",
+    "w136_170da_estate": "x136",
+    "w136_170da_pickup": "x136",
+    "w136_170da_ambulance": "x136",
+    "w136_170vb": "x136",
+    "w136_170vb_ambulance": "x136",
+    "w136_170db": "x136",
+    "w136_170db_ambulance": "x136",
+    "w136_170s": "x136",
+    "w136_170s_cabriolet_a": "x136",
+    "w136_170s_cabriolet_b": "x136",
+    "w136_170s_police": "x136",
+    "w136_170s_v": "x136",
+    "w136_170s_v_ambulance": "x136",
+    "w136_170s_d": "x136",
+    "w136_170s_d_ambulance": "x136"
+  },
+  "profiles": {
+    "x136": {
+      "side": [
+        98,
+        83,
+        25,
+        77,
+        41,
+        61,
+        45,
+        48,
+        97,
+        44,
+        108,
+        28,
+        123,
+        24,
+        166,
+        24,
+        183,
+        28,
+        193,
+        44,
+        198,
+        58,
+        220,
+        76
+      ],
+      "references": [
+        "https://www.mercedesman.ru/en/E-Class"
+      ]
+    }
+  }
+}

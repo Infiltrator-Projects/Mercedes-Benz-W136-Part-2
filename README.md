@@ -14,8 +14,8 @@ Successive Va and Vb revisions continued alongside the corresponding Da and Db d
 
 ## Installation
 
-1. [Download 900001136.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W136-Part-2/raw/refs/heads/main/production/900001136.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900001136.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W136-Part-2/raw/refs/heads/main/production/900001136.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900001136/workshopconfig.ini`.
 
 ## Vehicles
